@@ -1,0 +1,12 @@
+{
+  "threshold": 0.035175879396984924,
+  "expected_loss": 256640.0,
+  "tp": 2200,
+  "fp": 8824,
+  "fn": 842,
+  "tn": 76715,
+  "precision_at_threshold": 0.1995645863570392,
+  "recall_at_threshold": 0.7232084155161078,
+  "pr_curve_path": "/Users/avikshithreddy/Desktop/Fraud_detection/ieee-fraud-detection/reports/pr_curve.png",
+  "loss_curve_path": "/Users/avikshithreddy/Desktop/Fraud_detection/ieee-fraud-detection/reports/threshold_loss.png"
+}

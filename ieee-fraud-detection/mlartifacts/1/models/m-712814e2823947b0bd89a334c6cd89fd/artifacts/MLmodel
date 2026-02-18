@@ -1,0 +1,23 @@
+artifact_path: /Users/avikshithreddy/Desktop/Fraud_detection/ieee-fraud-detection/mlartifacts/1/models/m-712814e2823947b0bd89a334c6cd89fd/artifacts
+flavors:
+  python_function:
+    env:
+      conda: conda.yaml
+      virtualenv: python_env.yaml
+    loader_module: mlflow.sklearn
+    model_path: model.pkl
+    predict_fn: predict
+    python_version: 3.13.3
+  sklearn:
+    code: null
+    pickled_model: model.pkl
+    serialization_format: cloudpickle
+    sklearn_version: 1.8.0
+    skops_trusted_types: null
+mlflow_version: 3.9.0
+model_id: m-712814e2823947b0bd89a334c6cd89fd
+model_size_bytes: 1027157
+model_uuid: m-712814e2823947b0bd89a334c6cd89fd
+prompts: null
+run_id: 9e1b26b745ad4922a8455ae15d058658
+utc_time_created: '2026-02-17 21:58:00.460442'

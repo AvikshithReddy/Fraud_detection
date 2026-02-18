@@ -1,0 +1,11 @@
+{
+  "roc_auc": 0.8948749123581657,
+  "pr_auc": 0.5244211349541925,
+  "precision_at_k": 0.8903954802259887,
+  "threshold": 0.035175879396984924,
+  "expected_loss": 256640.0,
+  "cost_false_negative": 200.0,
+  "cost_false_positive": 10.0,
+  "n_train": 413378,
+  "n_valid": 88581
+}

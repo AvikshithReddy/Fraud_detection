@@ -1,0 +1,11 @@
+{
+  "entity_key_cols": [
+    "card1",
+    "card2"
+  ],
+  "target_encoding_cols": [
+    "P_emaildomain",
+    "R_emaildomain"
+  ],
+  "feature_count": 444
+}

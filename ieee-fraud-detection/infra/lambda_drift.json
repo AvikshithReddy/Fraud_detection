@@ -1,0 +1,15 @@
+{
+  "FunctionName": "fraud-drift",
+  "Runtime": "python3.11",
+  "Role": "<LAMBDA_ROLE_ARN>",
+  "Handler": "lambda_handler.lambda_handler",
+  "Timeout": 120,
+  "MemorySize": 1024,
+  "Environment": {
+    "Variables": {
+      "MLFLOW_TRACKING_URI": "http://<mlflow-host>:5001",
+      "DRIFT_REFERENCE": "s3://<bucket>/train_features.csv.gz",
+      "DRIFT_CURRENT": "s3://<bucket>/valid_features.csv.gz"
+    }
+  }
+}

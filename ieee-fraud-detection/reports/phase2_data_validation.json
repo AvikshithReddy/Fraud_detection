@@ -1,0 +1,23 @@
+{
+  "transactions": {
+    "ok": true,
+    "errors": [],
+    "warnings": [],
+    "missingness": {
+      "TransactionID": 0.0,
+      "isFraud": 0.0,
+      "TransactionDT": 0.0,
+      "TransactionAmt": 0.0
+    },
+    "rows": 590540
+  },
+  "identities": {
+    "ok": true,
+    "errors": [],
+    "warnings": [],
+    "missingness": {
+      "TransactionID": 0.0
+    },
+    "rows": 144233
+  }
+}
