@@ -105,6 +105,10 @@ Artifacts logged to MLflow:
 - Feature importance (`reports/feature_importance.csv`)
 - Model version (registered as `fraud-hgb`)
 
+
+<img width="1710" height="1107" alt="Screenshot 2026-02-17 at 4 18 52 PM" src="https://github.com/user-attachments/assets/ab397d8e-e454-42d6-ade2-5d5d4a06723d" />
+
+
 ### Phase 5 — API Deployment (Local)
 ```bash
 uvicorn app.main:app --host 0.0.0.0 --port 8000
